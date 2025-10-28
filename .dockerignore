@@ -1,0 +1,30 @@
+# Git files
+.git
+.gitignore
+
+# Documentation
+README.md
+*.md
+
+# Terraform files
+*.tf
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Ansible files
+*.yml
+*.yaml
+ansible/
+
+# CI/CD files
+.github/
+.gitlab-ci.yml
+Jenkinsfile
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
